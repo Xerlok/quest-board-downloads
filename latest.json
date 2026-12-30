@@ -1,12 +1,12 @@
 {
-  "version": "0.1.2",
+  "version": "0.2.0",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Xerlok/quest-board-downloads/releases/download/v0.1.2/quest-board-0.1.2-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTLytNZ21VTU9RaytBa2pmZ2R2ZnB6N2JJUzdOK0R6VWRFclEyUXFxc1dTdFIzZDcwbU5JSk5OSjdDandJOHphQ3JwUy9DZUVIQ084ZDlWdlVvZDJRcE1sUVM1UmIvcVFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTMxNjE5CWZpbGU6cXVlc3QtYm9hcmQtMC4xLjItc2V0dXAuZXhlCXZlcnNpb246MC4xLjIKN1pBcTZpOStKS1h0cjRkMU9DYU1OQjBoaDI5TDd0US91WUxISGtNOFY0Q3AzUlY0b01KWVVkUkliaHAwcDc0cEMxWUNZRWlJcFBSWlU4Y1o4MWNLQWc9PQo="
+      "url": "https://github.com/Xerlok/quest-board-downloads/releases/download/v0.2.0/quest-board-0.2.0-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTLytNZ21VTU9RazZlNHJJOXF5UDhMOFoxeVpORHFIOVNvQUgwQ1RYSldTRmtvU2I0a09xUTZNUmRLR09HMUVPMXg4UEcwVUNVa1Y0cnJuK3l3dmxmTFQwSVFmRHpKYVFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjUyMTk5CWZpbGU6cXVlc3QtYm9hcmQtMC4yLjAtc2V0dXAuZXhlCXZlcnNpb246MC4yLjAKT2w2VG9hUWNHUjhDVTVZS05lUWpZL1dKc0R4K2hoanJWVUlnK0VwVmRsd3VjMEpJYUI4NnBDUm1NNnNUVld1anJLYXVyZHR0RWswT0U0OWgvZ3RGQkE9PQo="
     }
   },
   "android": {
-    "url": "https://github.com/Xerlok/quest-board-downloads/releases/download/v0.1.2/quest-board-0.1.2.apk"
+    "url": "https://github.com/Xerlok/quest-board-downloads/releases/download/v0.2.0/quest-board-0.2.0.apk"
   }
 }
